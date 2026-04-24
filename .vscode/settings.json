@@ -1,0 +1,104 @@
+{
+    "python-envs.pythonProjects": [
+        {
+            "path": "Large_scale_drone_perception/Lecture_4/MarkerLocator",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Large_scale_drone_perception/Lecture_5/camera-calibration-with-large-chessboards",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Large_scale_drone_perception/Mini_Project/camera-calibration-with-large-chessboards/calibration.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Large_scale_drone_perception/Mini_Project/camera_calibration_with_large_chessboards",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Bio inspired systems/ultra_simple_sim.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Large_scale_drone_perception/Mini_Project/Camera_position.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Large_scale_drone_perception/Mini_Project/Plot_pose.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Large_scale_drone_perception/Mini_Project/Data_til_calibreringsproject",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Large_scale_drone_perception/Mini_Project",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Large_scale_drone_perception/Mini_Project/Calibrated",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Large_scale_drone_perception/Lecture_7/exercise_9_4_1.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Bio_inspired_systems/frontier_led_swarm.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Large_scale_drone_perception/slam_project",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Large_scale_drone_perception/slam_project/gps_extractor.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Large_scale_drone_perception/slam_project/frame_extractor.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Bio_inspired_systems/swarm.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Large_scale_drone_perception/slam_project/feature_extractor.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Large_scale_drone_perception/slam_project/project-visual-odometry/frame_extractor.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Large_scale_drone_perception/slam_project/project-visual-odometry/ImagePair.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        },
+        {
+            "path": "Large_scale_drone_perception/slam_project/project-visual-odometry/visual_slam.py",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Large media files
+*.MP4
+*.MOV
+*.mat
+*.pdf
+*.JPG
+*.jpg
+*.png
+*.mp4
+*.mov
